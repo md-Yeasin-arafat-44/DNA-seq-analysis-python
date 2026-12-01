@@ -46,10 +46,9 @@ Requirements
 Repository Structure
 
 dna-sequence-analysis-python/
-│
-├── README.md
-├── dna_analyzer.py
-└── dna_feature_calculator.py
+1.README.md
+2.dna_analyzer.py
+3.dna_feature_calculator.py
 
 Limitations
 
